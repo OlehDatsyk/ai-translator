@@ -475,11 +475,11 @@ Ideas for extending this project further:
 
 ## 14. License
 
-This project is provided as an educational example. You are free to use,
-modify, and extend it for personal or commercial projects.
+Released under the [MIT License](LICENSE). Copyright (c) 2026 Oleh Datsyk.
 
 ---
 
 **Enjoy building with AI! If you run into an issue not covered above,
 re-read the terminal output carefully - Flask and the OpenAI SDK both log
 detailed, specific error messages that usually point directly at the fix.**
+
